@@ -1,94 +1,88 @@
-# Sistema de Gerenciamento de Usuários com Suíte de Testes Completa
+# Sistema de Gerenciamento de Usuários com Suíte de Testes
 
-Este projeto acadêmico implementa um sistema básico de gerenciamento de usuários em JavaScript e demonstra uma estratégia de testes robusta em três níveis: **Unidade**, **Integração** e **Sistema**.
+Sistema simples de gerenciamento de usuários que demonstra estratégias de testes automatizados em três níveis: **Unidade**, **Integração** e **Sistema**.
 
-## 📖 Descrição do Projeto
+## Descrição
 
-O objetivo principal deste trabalho é ilustrar a aplicação prática de diferentes tipos de testes automatizados em um software. O sistema consiste em duas classes principais, `User` e `UserManager`, que permitem operações básicas de usuários em memória. Cada camada de interação do sistema é validada por uma abordagem de teste específica, garantindo a qualidade e a confiabilidade do código.
+Projeto acadêmico que ilustra a aplicação prática de diferentes tipos de testes automatizados. Implementa duas classes (`User` e `UserManager`) para operações básicas de usuários, com cada nível do sistema validado por uma abordagem de teste específica.
 
-## ✨ Funcionalidades
+## Funcionalidades
 
-  - **Gerenciamento de Usuários**: Adicionar, encontrar e listar usuários.
-  - **Validação de Dados**: Garante que os dados do usuário (como nome e e-mail) estejam em um formato válido.
-  - **Suíte de Testes Completa**:
-      - **Testes de Unidade**: Validam a lógica interna da classe `User` de forma isolada.
-      - **Testes de Integração**: Asseguram que as classes `User` e `UserManager` funcionem corretamente em conjunto.
-      - **Testes de Sistema**: Verificam a comunicação com sistemas externos reais (Google e GitHub) para validar a conectividade.
+- **Gerenciamento**: Adicionar, buscar e listar usuários
+- **Validação**: Campos obrigatórios (nome e email)
+- **Testes completos**: Unidade, integração e sistema
 
-## 🛠️ Tecnologias Utilizadas
+## Tipos de Teste
 
-  - **Linguagem**: JavaScript (ES6+)
-  - **Ambiente de Execução**: Node.js
-  - **Framework de Testes**: Jest
-  - **Módulos Nativos**: `https` (para o teste de sistema)
+**Testes de Unidade**
+- Validam a classe `User` isoladamente
+- Verificam validações e tratamento de erros
 
-## 🚀 Como Começar
+**Testes de Integração**  
+- Testam `User` e `UserManager` trabalhando juntos
+- Garantem funcionamento correto entre componentes
 
-Siga as instruções abaixo para configurar e executar o projeto em sua máquina local.
+**Testes de Sistema**
+- Validam conectividade externa (Google e GitHub)
+- Simulam integrações com APIs reais
 
-### Pré-requisitos
+## Tecnologias
 
-  - [Node.js](https://nodejs.org/) (versão 14 ou superior)
-  - [Visual Studio Code](https://code.visualstudio.com/) (ou outro editor de sua preferência)
+- JavaScript (ES6+)
+- Node.js
+- Jest
+- HTTPS (testes de sistema)
 
-### Instalação
+## Instalação
 
-1.  Clone o repositório para sua máquina local (ou baixe o arquivo ZIP).
-2.  Abra o diretório do projeto no Visual Studio Code.
-3.  Abra o terminal integrado (`Ctrl + '`).
-4.  Instale as dependências do projeto com o seguinte comando:
+1. **Clone o repositório**
+   ```bash
+   git clone https://github.com/seu-usuario/sistema-testes-usuarios.git
+   cd sistema-testes-usuarios
+   ```
 
-    npm install
+2. **Instale as dependências**
+   ```bash
+   npm install
+   ```
 
+## Executando os Testes
 
-## 🧪 Executando os Testes
-
-O projeto está configurado para executar os testes de forma simples e organizada.
-
-### Opção 1: Executar pelo Terminal
-
-Você pode rodar a suíte de testes completa ou cada nível de forma independente:
-
-# Rodar todos os testes (unidade, integração e sistema)
+**Todos os testes:**
+```bash
 npm test
-
-# Rodar apenas os testes de unidade
-npm run test:unit
-
-# Rodar apenas os testes de integração
-npm run test:integration
-
-# Rodar apenas o teste de sistema
-npm run test:system
 ```
 
-### Opção 2: Executar pela Interface do VS Code
+**Por tipo:**
+```bash
+npm run test:unit        # Apenas testes de unidade
+npm run test:integration # Apenas testes de integração  
+npm run test:system      # Apenas testes de sistema
+```
 
-1.  Instale a extensão [Jest](https://marketplace.visualstudio.com/items?itemName=Orta.vscode-jest) da Microsoft.
-2.  Abra a aba "Testing" na barra lateral esquerda.
-3.  Clique no ícone de "play" para executar todos os testes ou execute suítes específicas.
-
-Os resultados serão exibidos diretamente na interface, indicando sucesso (✅) ou falha (❌).
-
-## 📂 Estrutura de Arquivos
-
-A estrutura do projeto foi organizada para separar claramente o código-fonte dos testes:
+## Estrutura do Projeto
 
 ```
-/
 ├── src/
-│   └── user-system.js         # Código principal da aplicação
+│   └── user-system.js           # Classes principais
 ├── tests/
 │   ├── unit/
-│   │   └── user-unit.test.js      # Testes da classe User
+│   │   └── user-unit.test.js         # Testes da classe User
 │   ├── integration/
-│   │   └── user-integration.test.js # Testes de User + UserManager
+│   │   └── user-integration.test.js  # Testes integrados
 │   └── system/
-│       └── external-system.test.js  # Teste de conectividade externa
-├── package.json               # Dependências e scripts do projeto
-└── README.md                  # Este arquivo
+│       └── external-system.test.js   # Testes externos
+├── package.json
+└── README.md
 ```
 
-## ✍️ Autor
+## Resultados dos Testes
+
+- ✅ 10 testes de unidade
+- ✅ 16 testes de integração  
+- ✅ 6 testes de sistema
+- ✅ 100% cobertura das classes principais
+
+## Autor
 
 Pedro Henrique Skowronski
